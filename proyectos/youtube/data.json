@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "Todos",
+    "Música",
+    "Mixes",
+    "Manhua",
+    "Videojuegos",
+    "Podcasts",
+    "Otaku",
+    "Bart Simpson",
+    "Reguetón",
+    "En tiempo real"
+  ],
+  "videos": [
+    {
+      "id": 1,
+      "title": "Noticias de BN Periodismo - Edición Especial",
+      "category": "Todos",
+      "channel": "BN Periodismo",
+      "views": "245K",
+      "date": "hace 2 días",
+      "image": "canal/bn%20periodismo/video_thumbnail.png"
+    },
+    {
+      "id": 2,
+      "title": "Explorando con Charles - Aventuras Increíbles",
+      "category": "Todos",
+      "channel": "Charles",
+      "views": "512K",
+      "date": "hace 5 días",
+      "image": "canal/charles/video_thumbnail.png"
+    },
+    {
+      "id": 3,
+      "title": "Comentarios de Películas - Acción Pura",
+      "category": "Todos",
+      "channel": "Comentando Películas",
+      "views": "89K",
+      "date": "hace 1 día",
+      "image": "canal/comentando%20peliculas/video_thumbnail.png"
+    },
+    {
+      "id": 4,
+      "title": "Deutsche Welle Noticias Internacionales",
+      "category": "Todos",
+      "channel": "Deutsche Welle",
+      "views": "156K",
+      "date": "hace 3 días",
+      "image": "canal/dw/video_thumbnail.png"
+    },
+    {
+      "id": 5,
+      "title": "Enchufe TV - Sátira y Humor",
+      "category": "Todos",
+      "channel": "Enchufe TV",
+      "views": "1.2M",
+      "date": "hace 1 semana",
+      "image": "canal/enchufe%20tv/video_thumbnail.png"
+    },
+    {
+      "id": 6,
+      "title": "Historia Geopolítica - Conflictos Mundiales",
+      "category": "Todos",
+      "channel": "Historia Geopolítica",
+      "views": "458K",
+      "date": "hace 4 días",
+      "image": "canal/historia%20geopolitica/video_thumbnail.png"
+    },
+    {
+      "id": 7,
+      "title": "Veritasium - Ciencia Fascinante del Universo",
+      "category": "Todos",
+      "channel": "Veritasium",
+      "views": "2.3M",
+      "date": "hace 6 días",
+      "image": "canal/veritasium/video_thumbnail.png"
+    },
+    {
+      "id": 8,
+      "title": "Mix de Música Electrónica Relajante",
+      "category": "Música",
+      "channel": "Music Channel",
+      "views": "856K",
+      "date": "hace 3 días",
+      "image": "canal/bn%20periodismo/video_thumbnail.png"
+    },
+    {
+      "id": 9,
+      "title": "Lo Mejor de la Semana - Resumen",
+      "category": "Música",
+      "channel": "Enchufe TV",
+      "views": "567K",
+      "date": "hace 1 día",
+      "image": "canal/charles/video_thumbnail.png"
+    }
+  ]
+}

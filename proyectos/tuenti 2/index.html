@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Tuenti 2 - Operadora Móvil</title>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="section-header">
+        <div class="header-content">
+            <div class="header-title">
+                <h1>Tuenti</h1>
+            </div>
+            <div class="header-phone">
+                <p>0999999999</p>
+            </div>
+            <div class="header-icons">
+                <span class="badge">Línea activa</span>
+                <i class="fas fa-bell bell-icon"></i>
+                <span class="badge">5</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <!-- SECCIÓN ANUNCIOS - CAROUSEL -->
+        <section class="section-anuncios">
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="previousSlide()">‹</button>
+                <div class="carousel-wrapper">
+                    <div class="carousel" id="carousel">
+                        <!-- Carousel items cargados por JavaScript -->
+                    </div>
+                </div>
+                <button class="carousel-btn next" onclick="nextSlide()">›</button>
+            </div>
+            <div class="carousel-dots" id="carouselDots">
+                <!-- Dots cargados por JavaScript -->
+            </div>
+            <p style="font-size: 12px; color: #666; margin-top: 10px; text-align: center;">Haz clic en un anuncio para ver más información.</p>
+        </section>
+
+        <!-- SECCIÓN CARTA - BALANCE -->
+        <section class="section-carta">
+            <div class="card-balance">
+                <h2>TU SALDO</h2>
+                <div class="balance-amount">$0.00</div>
+                <button class="btn-comprar">Comprar más</button>
+                <div class="card-info">
+                    <p><strong>Vence:</strong> 5 Mar 2026</p>
+                    <p><strong>Incluye en combo:</strong> 
+                        <span class="combo-icons">
+                            <span class="combo-icon">🎧</span>
+                            <span class="combo-icon">🅣</span>
+                            <span class="combo-icon">💬</span>
+                        </span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DATOS - CAROUSEL CON GRÁFICOS -->
+        <section class="section-datos">
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="previousSlideDatos()">‹</button>
+                <div class="carousel-wrapper" style="flex: 1;">
+                    <div class="carousel" id="carouselDatos">
+                        <!-- Chart items cargados por JavaScript -->
+                    </div>
+                </div>
+                <button class="carousel-btn next" onclick="nextSlideDatos()">›</button>
+            </div>
+            <div class="carousel-dots" id="carouselDatosDots">
+                <!-- Dots cargados por JavaScript -->
+            </div>
+        </section>
+
+        <!-- SECCIÓN SERVICIOS -->
+        <section class="section-servicios">
+            <h2 style="text-align: left; margin-bottom: 20px;">SERVICIOS</h2>
+            <div class="servicios-grid" id="serviciosGrid">
+                <!-- Servicios cargados por JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- MENU NAVEGACIÓN FIJO -->
+    <nav class="menu-nav">
+        <div class="nav-item active" onclick="navigateTo('inicio')">
+            <div class="nav-icon"><i class="fas fa-home"></i></div>
+            <div class="nav-label">Inicio</div>
+        </div>
+        <div class="nav-item" onclick="navigateTo('uso')">
+            <div class="nav-icon"><i class="fas fa-chart-pie"></i></div>
+            <div class="nav-label">Uso</div>
+        </div>
+        <div class="nav-item" onclick="navigateTo('compras')">
+            <div class="nav-icon"><i class="fas fa-shopping-bag"></i></div>
+            <div class="nav-label">Compras</div>
+        </div>
+        <div class="nav-item" onclick="navigateTo('servicios')">
+            <div class="nav-icon"><i class="fas fa-cogs"></i></div>
+            <div class="nav-label">Servicios</div>
+        </div>
+        <div class="nav-item" onclick="navigateTo('perfil')">
+            <div class="nav-icon"><i class="fas fa-user"></i></div>
+            <div class="nav-label">Perfil</div>
+        </div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

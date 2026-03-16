@@ -1,0 +1,64 @@
+{
+  "nombre": "Jhon Doe",
+  "carrera": "Estudiante de Ingeniería de Sistemas",
+  "universidad": "Universidad Ejemplo",
+  "historia": "Soy un estudiante apasionado por el desarrollo web y la creación de soluciones digitales. Me interesa construir experiencias limpias, funcionales y centradas en el usuario. Durante mi proceso de formación he participado en proyectos académicos y personales que fortalecieron mis habilidades técnicas y de trabajo en equipo.",
+  "logros": [
+    {
+      "titulo": "Proyecto Web Completo",
+      "descripcion": "Desarrollo de aplicación web full-stack con React y Node.js"
+    },
+    {
+      "titulo": "Primer Freelance",
+      "descripcion": "Completé exitosamente mi primer proyecto como freelancer"
+    },
+    {
+      "titulo": "Liderazgo en Equipo",
+      "descripcion": "Lideré un equipo de 5 desarrolladores en un proyecto académico"
+    },
+    {
+      "titulo": "Certificación en Cloud",
+      "descripcion": "Obtuve certificación AWS Solutions Architect Associate"
+    }
+  ],
+  "certificados": [
+    {
+      "nombre": "React Advanced Patterns",
+      "institucion": "Platzi",
+      "fecha": "Diciembre 2024"
+    },
+    {
+      "nombre": "JavaScript Mastery",
+      "institucion": "Coursera",
+      "fecha": "Noviembre 2024"
+    },
+    {
+      "nombre": "Web Design Fundamentals",
+      "institucion": "Udemy",
+      "fecha": "Octubre 2024"
+    },
+    {
+      "nombre": "Git & GitHub Pro",
+      "institucion": "LinkedIn Learning",
+      "fecha": "Septiembre 2024"
+    }
+  ],
+  "herramientas": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "MySQL",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Figma",
+    "AWS",
+    "Docker",
+    "REST APIs",
+    "TypeScript"
+  ]
+}

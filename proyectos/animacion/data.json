@@ -1,0 +1,85 @@
+{
+  "nombre": "Animación Digital",
+  "descripcion": "Galería e portfolio de proyectos de animación digital en 2D y 3D. Muestra trabajos realizados en diferentes técnicas como motion graphics, animación de personajes y efectos visuales.", 
+  "objetivos": [
+    {
+      "titulo": "Exhibir Trabajos",
+      "descripcion": "Mostrar un portfolio profesional de proyectos de animación completados."
+    },
+    {
+      "titulo": "Demostrar Habilidades",
+      "descripcion": "Evidenciar experiencia en animación 2D, 3D, VFX y motion graphics."
+    },
+    {
+      "titulo": "Atraer Clientes",
+      "descripcion": "Crear una plataforma para contacto directo con potenciales clientes."
+    },
+    {
+      "titulo": "Documentar Proceso",
+      "descripcion": "Share behind-the-scenes content y proceso creativo de los proyectos."
+    }
+  ],
+  "caracteristicas": [
+    {
+      "icono": "fas fa-film",
+      "titulo": "Galería 3D",
+      "descripcion": "Visualización interactiva de modelos 3D y animaciones con rotación en tiempo real."
+    },
+    {
+      "icono": "fas fa-play-circle",
+      "titulo": "Reproductor Video",
+      "descripcion": "Videos optimizados en Alta Definición con controles de reproducción avanzados."
+    },
+    {
+      "icono": "fas fa-image",
+      "titulo": "Portafolio Destacado",
+      "descripcion": "Selección de proyectos más importantes con descripciones detalladas."
+    },
+    {
+      "icono": "fas fa-pencil-ruler",
+      "titulo": "Proceso Creativo",
+      "descripcion": "Documentación del proceso de cada proyecto desde concepto hasta resultado final."
+    },
+    {
+      "icono": "fas fa-download",
+      "titulo": "Descargables",
+      "descripcion": "Descarga reel de demostración y portafolio en formato PDF de alta calidad."
+    },
+    {
+      "icono": "fas fa-comments",
+      "titulo": "Testimonios",
+      "descripcion": "Comentarios de clientes satisfechos sobre la calidad del trabajo."
+    }
+  ],
+  "tecnologias": [
+    {"nombre": "Blender", "icono": "fas fa-cube"},
+    {"nombre": "After Effects", "icono": "fas fa-film"},
+    {"nombre": "Three.js", "icono": "fas fa-code"},
+    {"nombre": "Babylon.js", "icono": "fas fa-globe"},
+    {"nombre": "WebGL", "icono": "fas fa-vector-square"},
+    {"nombre": "HTML5", "icono": "fab fa-html5"}
+  ],
+  "galeria": [
+    "https://via.placeholder.com/300x200?text=Animaci%C3%B3n+3D",
+    "https://via.placeholder.com/300x200?text=Motion+Graphics",
+    "https://via.placeholder.com/300x200?text=Personajes",
+    "https://via.placeholder.com/300x200?text=VFX"
+  ],
+  "enlaces": [
+    {
+      "texto": "Ver Código",
+      "icono": "fab fa-github",
+      "url": "https://github.com"
+    },
+    {
+      "texto": "Ver Demo",
+      "icono": "fas fa-globe",
+      "url": "https://ejemplo.com"
+    },
+    {
+      "texto": "Ver en Vivo",
+      "icono": "fas fa-external-link-alt",
+      "url": "https://animacion-demo.com"
+    }
+  ]
+}

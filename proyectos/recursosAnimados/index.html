@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Librería NEXUS - Planes de Suscripción</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1 id="main-title"><i class="fa-solid fa-book"></i> Planes de Suscripción</h1>
+    <h2 id="subtitle">Elige el plan ideal para tu experiencia en la librería</h2>
+  </header>
+  <main class="main-content">
+    <section class="plans">
+      <!-- Plan Básico.............................. -->
+      <div class="plan-card" data-plan="basico">
+        <div class="card-inner">
+          <div class="card-front">
+            <h3>Plan Básico</h3>
+            <div class="plan-price">$5 <span>/ mes</span></div>
+            <ul>
+              <li>5 libros/mes gratis</li>
+              <li>Imágenes estándar</li>
+              <li>Formato EPUB</li>
+              <li>Cafetería 10% desc.</li>
+            </ul>
+            <button class="see-more-btn">Ver más</button>
+          </div>
+          <div class="card-back">
+            <h4>Detalles Básico</h4>
+            <p>Ideal para lectores ocasionales. Acceso a descuentos exclusivos en cafetería.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Plan Estándar............... -->
+      <div class="plan-card" data-plan="estandar">
+        <div class="card-inner">
+          <div class="card-front">
+            <h3>Plan Estándar</h3>
+            <div class="plan-price">$15 <span>/ mes</span></div>
+            <ul>
+              <li>10 libros/mes gratis</li>
+              <li>Imágenes HD</li>
+              <li>EPUB y PDF</li>
+              <li>Co-working 5h/semana</li>
+            </ul>
+            <button class="see-more-btn">Ver más</button>
+          </div>
+          <div class="card-back">
+            <h4>Detalles Estándar</h4>
+            <p>Perfecto para estudiantes y profesionales. Acceso flexible a zona co-working.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Plan Premium...................... -->
+      <div class="plan-card" data-plan="premium">
+        <div class="card-inner">
+          <div class="card-front">
+            <h3>Plan Premium</h3>
+            <div class="plan-price">$30 <span>/ mes</span></div>
+            <ul>
+              <li>20 libros/mes gratis</li>
+              <li>Imágenes Ultra HD</li>
+              <li>Todos los formatos</li>
+              <li>Co-working y cafetería ilimitados</li>
+            </ul>
+            <button class="see-more-btn">Ver más</button>
+          </div>
+          <div class="card-back">
+            <h4>Detalles Premium</h4>
+            <p>La experiencia total: acceso ilimitado y los mejores beneficios.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="summary-container">
+      <aside id="plan-summary">
+        <h3>Resumen del Plan Seleccionado</h3>
+        <div id="summary-content">
+          <p>Selecciona un plan para ver los detalles aquí.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

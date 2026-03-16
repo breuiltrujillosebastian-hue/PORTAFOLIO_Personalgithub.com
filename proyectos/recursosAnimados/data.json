@@ -1,0 +1,85 @@
+{
+  "nombre": "Recursos Animados",
+  "descripcion": "Biblioteca completa de recursos animados reutilizables para proyectos web. Colección de animaciones CSS3, JavaScript y transiciones diseñadas para mejorar la experiencia visual de aplicaciones web modernas.",
+  "objetivos": [
+    {
+      "titulo": "Proporcionar Animaciones Libre",
+      "descripcion": "Crear una biblioteca de animaciones CSS3 y JavaScript de código abierto y gratuita para desarrolladores."
+    },
+    {
+      "titulo": "Facilitar Integración",
+      "descripcion": "Permitir que los desarrolladores integren fácilmente animaciones en sus proyectos con solo copiar código."
+    },
+    {
+      "titulo": "Documentación Completa",
+      "descripcion": "Proporcionar ejemplos detallados y guías de uso para cada animación disponible."
+    },
+    {
+      "titulo": "Optimización de Rendimiento",
+      "descripcion": "Garantizar que todas las animaciones estén optimizadas para máximo rendimiento en todos los navegadores."
+    }
+  ],
+  "caracteristicas": [
+    {
+      "icono": "fas fa-magic",
+      "titulo": "Animaciones Entrada",
+      "descripcion": "Efectos de aparecer con múltiples variantes como fade, slide, bounce y zoom."
+    },
+    {
+      "icono": "fas fa-exchange-alt",
+      "titulo": "Transiciones Suaves",
+      "descripcion": "Transiciones fluidas entre estados de elementos con control total."
+    },
+    {
+      "icono": "fas fa-spinner",
+      "titulo": "Efectos de Carga",
+      "descripcion": "Spinners, skeletons y loaders con diferentes estilos y velocidades."
+    },
+    {
+      "icono": "fas fa-hover",
+      "titulo": "Efectos Hover",
+      "descripcion": "Efectos interactivos que responden al movimiento del mouse."
+    },
+    {
+      "icono": "fas fa-code",
+      "titulo": "Fácil de Usar",
+      "descripcion": "Solo agrega clases CSS o llama funciones JavaScript simples."
+    },
+    {
+      "icono": "fas fa-browser",
+      "titulo": "Compatible Navegadores",
+      "descripcion": "Funciona en todos los navegadores modernos con fallbacks."
+    }
+  ],
+  "tecnologias": [
+    {"nombre": "CSS3", "icono": "fab fa-css3"},
+    {"nombre": "JavaScript", "icono": "fab fa-js"},
+    {"nombre": "GSAP", "icono": "fas fa-film"},
+    {"nombre": "Anime.js", "icono": "fas fa-play"},
+    {"nombre": "Tailwind CSS", "icono": "fas fa-wind"},
+    {"nombre": "WebGL", "icono": "fas fa-cube"}
+  ],
+  "galeria": [
+    "https://via.placeholder.com/300x200?text=Animacion+Entrada",
+    "https://via.placeholder.com/300x200?text=Transiciones",
+    "https://via.placeholder.com/300x200?text=Loaders",
+    "https://via.placeholder.com/300x200?text=Efectos"
+  ],
+  "enlaces": [
+    {
+      "texto": "Ver Código",
+      "icono": "fab fa-github",
+      "url": "https://github.com"
+    },
+    {
+      "texto": "Ver Demo",
+      "icono": "fas fa-globe",
+      "url": "https://ejemplo.com"
+    },
+    {
+      "texto": "Ver en Vivo",
+      "icono": "fas fa-external-link-alt",
+      "url": "https://animaciones-demo.com"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube - Reproductor de Video</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-left">
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="logo">
+                <i class="fab fa-youtube"></i>
+                <span>YouTube</span>
+            </div>
+        </div>
+        
+        <div class="header-center">
+            <div class="search-box">
+                <input type="text" placeholder="Buscar">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="header-right">
+            <button class="icon-btn">
+                <i class="fas fa-video"></i>
+            </button>
+            <button class="icon-btn">
+                <i class="fas fa-bell"></i>
+            </button>
+            <button class="icon-btn profile-btn">
+                <i class="fas fa-user-circle"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-section">
+                <div class="sidebar-item active">
+                    <i class="fas fa-home"></i>
+                    <span>Inicio</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-bolt"></i>
+                    <span>Shorts</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Suscripciones</span>
+                </div>
+            </div>
+            
+            <div class="sidebar-divider"></div>
+            
+            <div class="sidebar-section">
+                <p class="sidebar-label">TÚ</p>
+                <div class="sidebar-item">
+                    <i class="fas fa-history"></i>
+                    <span>Historial</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-folder"></i>
+                    <span>Lista de reproducción</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Ver más tarde</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-thumbs-up"></i>
+                    <span>Videos que me gustan</span>
+                </div>
+            </div>
+
+            <div class="sidebar-divider"></div>
+            
+            <div class="sidebar-section">
+                <p class="sidebar-label">SUSCRIPICIONES</p>
+                <div class="sidebar-item">
+                    <i class="fas fa-circle" style="font-size: 8px; background: #ffb3ba; border-radius: 50%; padding: 6px; color: #ffb3ba;"></i>
+                    <span>DW Español</span>
+                </div>
+                <div class="sidebar-item">
+                    <i class="fas fa-circle" style="font-size: 8px; background: #87ceeb; border-radius: 50%; padding: 6px; color: #87ceeb;"></i>
+                    <span>Enchufe.tv</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <!-- CATEGORÍAS -->
+            <div class="categories" id="categoriesContainer">
+                <!-- Categorías se cargarán dinámicamente -->
+            </div>
+
+            <!-- SECCIÓN DE VIDEOS RECOMENDADOS -->
+            <div class="videos-section">
+                <h2 class="section-title">Videos recomendados</h2>
+                
+                <!-- GRID DE VIDEOS -->
+                <div class="videos-grid" id="videosGrid">
+                    <!-- Los videos se cargarán dinámicamente aquí -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- MODAL DE VIDEO -->
+    <div class="video-modal" id="videoModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="video-player">
+                <img id="videoImage" src="" alt="Video" class="video-thumbnail-modal">
+            </div>
+            <div class="video-info">
+                <h2 id="videoTitle">Título del Video</h2>
+                <p id="videoCategory">Categoría</p>
+                <div class="video-stats">
+                    <span id="videoViews">1.2M visualizaciones</span>
+                    <span id="videoDate">hace 2 días</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

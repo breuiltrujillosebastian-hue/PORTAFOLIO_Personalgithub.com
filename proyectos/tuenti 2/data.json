@@ -1,0 +1,85 @@
+{
+  "nombre": "Tuenti 2",
+  "descripcion": "Segunda versión mejorada de la plataforma de red social Tuenti. Esta evolución incorpora nuevas funcionalidades de seguridad, mejor rendimiento y una interfaz de usuario más intuitiva para una experiencia social óptima.",
+  "objetivos": [
+    {
+      "titulo": "Mejorar Seguridad",
+      "descripcion": "Implementar autenticación de dos factores, encriptación end-to-end y protección avanzada de datos."
+    },
+    {
+      "titulo": "Aumentar Rendimiento",
+      "descripcion": "Optimizar la base de datos y mejorar tiempos de carga para mejor fluidez."
+    },
+    {
+      "titulo": "Nuevas Funcionalidades",
+      "descripcion": "Agregar videollamadas, transmisión en vivo y herramientas de moderación comunitaria."
+    },
+    {
+      "titulo": "Experiencia Mejorada",
+      "descripcion": "Rediseño UI/UX con enfoque en accesibilidad y diseño responsivo."
+    }
+  ],
+  "caracteristicas": [
+    {
+      "icono": "fas fa-lock",
+      "titulo": "Seguridad Reforzada",
+      "descripcion": "Autenticación 2FA, encriptación E2E y control de privacidad granular."
+    },
+    {
+      "icono": "fas fa-video",
+      "titulo": "Videollamadas",
+      "descripcion": "Llamadas de video en HD con soporte para grupos de hasta 10 personas."
+    },
+    {
+      "icono": "fas fa-bolt",
+      "titulo": "Rendimiento Optimizado",
+      "descripcion": "Carga más rápida y menos consumo de datos en dispositivos móviles."
+    },
+    {
+      "icono": "fas fa-crown",
+      "titulo": "Perfil Premium",
+      "descripcion": "Opciones de personalización avanzada y acceso a filtros exclusivos."
+    },
+    {
+      "icono": "fas fa-shield",
+      "titulo": "Control Parental",
+      "descripcion": "Herramientas para padres que desean monitorear uso de menores."
+    },
+    {
+      "icono": "fas fa-globe",
+      "titulo": "Soporte Multiidioma",
+      "descripcion": "Interfaz disponible en más de 40 idiomas con localización completa."
+    }
+  ],
+  "tecnologias": [
+    {"nombre": "React", "icono": "fab fa-react"},
+    {"nombre": "Node.js", "icono": "fab fa-node-js"},
+    {"nombre": "WebRTC", "icono": "fas fa-phone"},
+    {"nombre": "Docker", "icono": "fab fa-docker"},
+    {"nombre": "Kubernetes", "icono": "fas fa-cube"},
+    {"nombre": "Redis", "icono": "fas fa-database"}
+  ],
+  "galeria": [
+    "https://via.placeholder.com/300x200?text=Inicio+Mejorado",
+    "https://via.placeholder.com/300x200?text=Videollamadas",
+    "https://via.placeholder.com/300x200?text=Seguridad",
+    "https://via.placeholder.com/300x200?text=Nuevas+Funciones"
+  ],
+  "enlaces": [
+    {
+      "texto": "Ver Código",
+      "icono": "fab fa-github",
+      "url": "https://github.com"
+    },
+    {
+      "texto": "Ver Demo",
+      "icono": "fas fa-globe",
+      "url": "https://ejemplo.com"
+    },
+    {
+      "texto": "Ver en Vivo",
+      "icono": "fas fa-external-link-alt",
+      "url": "https://tuenti2-demo.com"
+    }
+  ]
+}
